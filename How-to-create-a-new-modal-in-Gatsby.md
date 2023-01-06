@@ -1,3 +1,7 @@
+Know that we have React 16.8.2 in our package
+
+That means we can useState(), which got introduced in React 16.8
+
 First read this [guide](https://markoskon.com/modals-in-gatsby/)
 
  
